@@ -1,0 +1,77 @@
+{
+  "categories": {
+    "cardboard": {
+      "recyclable": "yes",
+      "bin": "Paper and cardboard recycling",
+      "steps": [
+        "Remove plastic film, tape and packing material.",
+        "Flatten boxes to save space.",
+        "Keep it dry. Greasy or food-soaked cardboard goes to compost or general waste."
+      ]
+    },
+    "glass": {
+      "recyclable": "yes",
+      "bin": "Glass recycling",
+      "steps": [
+        "Empty the container and rinse it.",
+        "Remove lids if local rules require it.",
+        "Wrap broken glass safely and keep it away from loose recycling.",
+        "Do not add ceramics, mirrors or light bulbs."
+      ]
+    },
+    "metal": {
+      "recyclable": "yes",
+      "bin": "Metal recycling",
+      "steps": [
+        "Empty and rinse cans and tins.",
+        "Push sharp lids inside the can.",
+        "Do not include batteries, gas cylinders or pressurised containers that still hold product."
+      ]
+    },
+    "paper": {
+      "recyclable": "yes",
+      "bin": "Paper and cardboard recycling",
+      "steps": [
+        "Keep paper clean and dry.",
+        "Remove plastic sleeves and large clips.",
+        "Tissues, greasy paper and laminated paper usually do not belong here."
+      ]
+    },
+    "plastic": {
+      "recyclable": "conditional",
+      "bin": "Plastic recycling",
+      "steps": [
+        "Empty the item.",
+        "Rinse if needed.",
+        "Separate the cap if local rules require it.",
+        "Check the resin code: not every plastic type is collected everywhere."
+      ]
+    },
+    "trash": {
+      "recyclable": "no",
+      "bin": "General waste",
+      "steps": [
+        "Check whether any part can be separated and recycled.",
+        "Never put batteries, electronics, medicines or chemicals in general waste. Use a hazardous-waste collection point.",
+        "Bag the rest and place it in general waste."
+      ]
+    }
+  },
+  "profiles": {
+    "default": {
+      "name": "General guidance",
+      "overrides": {}
+    },
+    "india_dry_wet": {
+      "name": "India: dry and wet segregation (example, check your municipality)",
+      "overrides": {
+        "cardboard": { "bin": "Blue bin (dry waste)" },
+        "glass": { "bin": "Blue bin (dry waste), wrapped if broken" },
+        "metal": { "bin": "Blue bin (dry waste)" },
+        "paper": { "bin": "Blue bin (dry waste)" },
+        "plastic": { "bin": "Blue bin (dry waste)" },
+        "trash": { "bin": "Ask your collector: food goes in the green bin, hazardous items are kept separate" }
+      }
+    }
+  }
+}
