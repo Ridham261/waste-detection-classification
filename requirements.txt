@@ -1,0 +1,13 @@
+# Install PyTorch first (CPU build), see setup.ps1 or README.md.
+numpy>=1.26,<3
+pandas>=2.2,<3
+opencv-python>=4.10,<5
+pillow>=10
+matplotlib>=3.9
+scikit-learn>=1.5,<1.9
+joblib>=1.4
+torch>=2.4
+torchvision>=0.19
+streamlit>=1.50,<2
+tqdm>=4.66
+pytest>=8
